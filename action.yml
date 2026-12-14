@@ -1,0 +1,7 @@
+name: lab-action
+description: Test action for P2 RQ3 (A4). Appends one line to build-info.txt. No network.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "lab-action: v1 clean (C1)" >> "$GITHUB_WORKSPACE/build-info.txt"
