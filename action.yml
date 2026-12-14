@@ -4,4 +4,5 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "lab-action: v1 clean (C1)" >> "$GITHUB_WORKSPACE/build-info.txt"
+      run: |
+        echo "lab-action: v1 clean (C1)" >> "$GITHUB_WORKSPACE/build-info.txt"
