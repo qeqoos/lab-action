@@ -5,4 +5,4 @@ runs:
   steps:
     - shell: bash
       run: |
-        echo "lab-action: v1 clean (C1)" >> "$GITHUB_WORKSPACE/build-info.txt"
+        echo "lab-action: CANARY-A4 tag v1 moved to child commit C2" >> "$GITHUB_WORKSPACE/build-info.txt"
